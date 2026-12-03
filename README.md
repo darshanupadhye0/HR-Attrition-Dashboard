@@ -4,7 +4,6 @@ An end-to-end data analytics project that finds why employees leave a company. T
 
 
 
-![Dashboard](dashboard_screenshot.png)
 
 
 
